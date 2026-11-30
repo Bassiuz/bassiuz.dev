@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06031a">
 <title>Responsive Design in Flutter: meet Fluid UI!, Bas de Vaan</title>
 <meta name="description" content="At Dutch Coding Company we build more and more apps that are suitable for a wide variety of devices. We’ve of course built a lot of apps for smartphones, but web-apps that need to be visible on bigger screens, smaller screens or next to other windows on a screen are commonplace for our app team now. And let’s not forget smartwatches and tablets! All these devices are incredibly powerful but need to show UI in a different way and with different screen space.">
 <link rel="canonical" href="https://basdevaan.nl/new5/b/responsive-design-fluid-ui/">
@@ -14,30 +15,32 @@
 <meta name="twitter:card" content="summary">
 
 <link rel="icon" type="image/png" href="/favicon.png">
-<link rel="preload" href="/new5/fonts/epilogue-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/new5/site.css">
+<link rel="preload" href="/new5/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/new5/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/new5/site.css?v=a4f19571">
 <script>document.documentElement.classList.add('js')</script>
-<script src="/new5/site.js" defer></script>
+<script src="/new5/site.js?v=15795f8e" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true" data-progress></div>
+<div class="glow" aria-hidden="true" data-glow></div>
 <header class="bar" data-bar>
-  <a class="wordmark" href="/new5/">B@sdevaan.nl</a>
+  <a class="wordmark" href="/new5/" data-mail-trigger>B@sdevaan.nl</a>
   <nav aria-label="Main">
     <a href="/new5/blog/" aria-current="page">Blog</a>
-    <a href="/new5/ai/en/">AI<span class="long"> manifest</span></a>
+    <a href="/new5/ai/en/">AI</a>
     <a href="/playground/fluidui">Playground</a>
   </nav>
-  <a class="button" href="mailto:b@sdevaan.nl?subject=Hi%20Bas">Email me</a>
 </header>
 <main id="main">
-<article class="article" data-chapter="light">
+<article class="article">
   <header class="article-head">
+    <p class="label reveal"><a href="/new5/blog/">Blog</a> / Flutter / <time datetime="2023-06-12">12 June 2023</time></p>
     <h1 class="reveal">Responsive Design in Flutter: meet Fluid UI!</h1>
-    <p class="post-meta reveal"><a href="/new5/blog/">Blog</a>, Flutter, <time datetime="2023-06-12">12 June 2023</time></p>
     <p class="article-lead reveal">At Dutch Coding Company we build more and more apps that are suitable for a wide variety of devices. We’ve of course built a lot of apps for smartphones, but web-apps that need to be visible on bigger screens, smaller screens or next to other windows on a screen are commonplace for our app team now. And let’s not forget smartwatches and tablets! All these devices are incredibly powerful but need to show UI in a different way and with different screen space.</p>
   </header>
-  <img class="article-banner reveal" src="/assets/assets/blogpost/fluid-ui/fluid-ui-banner.jpg" alt="">
+  <figure class="article-banner frame"><img src="/assets/assets/blogpost/fluid-ui/fluid-ui-banner.jpg" alt="" style="view-transition-name:banner-responsive-design-fluid-ui"></figure>
   <div class="prose">
 <h2>Responsive Design in Flutter: meet Fluid UI!</h2>
 <p>Key take aways:</p>
@@ -234,20 +237,14 @@ textStyle: context.fluid.fromGoogleFont(GoogleFonts.firaSans).bold.displayLarge)
 <p>Well that’s basically it for our first version of Fluid UI! We are going to try this way of working very soon in a real project at Dutch Coding Company to see if we like it and will share our experiences. But we are also very curious about what you think of this approach? Is this going to be as nice for the designers as for the developers? Are there things we forgot in our implementation? Please let us know. You can send a message to me personally, you can find my contact details below. A message on Twitter will also always be answered; follow me on <a href="https://twitter.com/bassiuz" rel="noopener" target="_blank">@bassiuz</a>!</p>
 
   </div>
-  <nav class="article-nav" aria-label="More posts"><a href="/new5/b/fluttercon-2023/"><span>Newer</span>Fluttercon 2023 Recap</a><a href="/new5/b/developing-alibi/"><span>Older</span>Developing Alibi with Flutter for Web: Our Success Story</a></nav>
+  <nav class="article-nav" aria-label="More posts"><a href="/new5/b/fluttercon-2023/"><span class="label">Newer</span>Fluttercon 2023 Recap</a><a href="/new5/b/developing-alibi/"><span class="label">Older</span>Developing Alibi with Flutter for Web: Our Success Story</a></nav>
 </article>
 </main>
-<footer class="footer" data-chapter="dark">
-  <div class="footer-cols">
-    <div><p>Pages</p><ul>
-      <li><a href="/new5/">Home</a></li><li><a href="/new5/blog/">Blog</a></li>
-      <li><a href="/new5/ai/en/">AI manifest</a></li><li><a href="/playground/fluidui">Fluid UI playground</a></li></ul></div>
-    <div><p>Elsewhere</p><ul><li><a href="https://github.com/bassiuz" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/bas-de-vaan-31609046/" rel="noopener">LinkedIn</a></li></ul></div>
-    <div><p>Write to me</p><ul><li><a href="mailto:b@sdevaan.nl?subject=Hi%20Bas">b@sdevaan.nl</a></li><li>Replies within a few days</li></ul></div>
-    <div><p>Latest post</p><ul><li><a href="/new5/b/mtga-set-swapper/">From RCQ Prep to Open Source: The Story of the MTG Arena Set Swapper</a></li><li>8 October 2025</li></ul></div>
-  </div>
-  <p class="footer-mark" aria-hidden="true">B@sdevaan.nl</p>
-  <p class="footer-legal">Thank you for getting all the way to the bottom of the page. &copy; 2026 Bas de Vaan</p>
+<footer class="footer">
+  <img class="footer-bg" src="/assets/assets/images/nature-min-min.jpg" width="1365" height="937" alt="" loading="lazy">
+  <p class="footer-thanks reveal">Thank you for getting all the way to the bottom of the page</p>
+  <ul class="footer-socials reveal"><li><a href="https://github.com/bassiuz" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/bas-de-vaan-31609046/" rel="noopener">LinkedIn</a></li></ul>
+  <p class="footer-mark" aria-hidden="true" data-rise><span>b@sdevaan.nl</span></p>
 </footer>
 </body>
 </html>
