@@ -53,7 +53,7 @@ If you're using bloc but haven't tried this feature yet, I highly recommend givi
 
 Earlier this year, I wrote an article about our experience in Berlin. If you want to read more about Fluttercon, make sure to check out the full article here 👇🏼
 
-[https://www.basdevaan.nl/#/b/fluttercon-2023](https://www.basdevaan.nl/#/b/fluttercon-2023)
+[https://basdevaan.nl/b/fluttercon-2023/](https://basdevaan.nl/b/fluttercon-2023/)
 
 I also wanted to give a shoutout to the rest of the App Dev community. Through social media and meetups, I've had the opportunity to meet and learn from many new people. I want to extend a special thanks to the FlutterNL Meetup group for hosting most of the meetups I attended last year and providing valuable insights into Flutter.
 

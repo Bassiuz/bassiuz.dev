@@ -179,7 +179,7 @@ This function will return a TextStyle that can be put in a Text widget as shown 
 
 ![ezgif.com-optimize.gif](assets/assets/blogpost/fluid-ui/demo.gif)
 
-We wanted to have a nice demo app to play around with, see some different type scales and fonts; and that is why we added the FluidUI Playground as the example app to the GitHub repository. You can check it out yourself or just check on [our web app online!](https://fluid.basdevaan.nl) In this playground you can set your own settings and see how a basic layout is impacted by screen size changes and configuration changes. You can later use these exact configuration in your own project. If you want to see the code for this playground, you can check it in the [example app on Github](https://github.com/DutchCodingCompany/fluid_ui_design/tree/main/example)!
+We wanted to have a nice demo app to play around with, see some different type scales and fonts; and that is why we added the FluidUI Playground as the example app to the GitHub repository. You can check it out yourself or just check on [our web app online!](https://basdevaan.nl/playground/fluidui) In this playground you can set your own settings and see how a basic layout is impacted by screen size changes and configuration changes. You can later use these exact configuration in your own project. If you want to see the code for this playground, you can check it in the [example app on Github](https://github.com/DutchCodingCompany/fluid_ui_design/tree/main/example)!
 
 ‌‌ 
 

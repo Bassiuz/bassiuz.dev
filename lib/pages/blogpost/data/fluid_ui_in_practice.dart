@@ -1,7 +1,7 @@
 const String fluidUiInPracticeContent = r'''
 # Putting it into practice - Fluid UI
 
-A couple of months ago, [I wrote about Fluid UI](https://www.basdevaan.nl/#/b/responsive-design-fluid-ui); a package that our team developed for Flutter to create better responsive user interfaces. If you haven't read my previous post yet, I recommend reading it before continuing with this one. The previous post explains how Fluid UI dynamically determines sizes and typeface sizes based on the width of the screen within a certain range. Typically, you would create a couple of breakpoints to change sizing and layouts, but by using Fluid UI, you create infinite breakpoints, resulting in a highly responsive layout on all different screen sizes.
+A couple of months ago, [I wrote about Fluid UI](https://basdevaan.nl/b/responsive-design-fluid-ui/); a package that our team developed for Flutter to create better responsive user interfaces. If you haven't read my previous post yet, I recommend reading it before continuing with this one. The previous post explains how Fluid UI dynamically determines sizes and typeface sizes based on the width of the screen within a certain range. Typically, you would create a couple of breakpoints to change sizing and layouts, but by using Fluid UI, you create infinite breakpoints, resulting in a highly responsive layout on all different screen sizes.
 
 Lately, I have been wanting to put some of my newly acquired techniques into practice in an actual project without diluting projects for customers with experimental work. That's why I rebuilt my personal website in Flutter! In fact, you are checking it out right now! This website is entirely built with Flutter and will be the place where I post my blogs and playground widgets to fiddle around with. It's also a safe environment for me to try out some new techniques. 🙏
 
@@ -26,7 +26,7 @@ While using it, I have not encountered any major drawbacks yet, which is a good 
 
 ## Playground
 
-The package I wrote has a nice playground but the examples are really simple. That's why I wanted to create a playground page on my own website to experiment with it. You can also find this playground page at [https://www.basdevaan.nl/#/playground/fluidui](https://www.basdevaan.nl/#/playground/fluidui). Technically, you can even read this blog inside the playground 😃.
+The package I wrote has a nice playground but the examples are really simple. That's why I wanted to create a playground page on my own website to experiment with it. You can also find this playground page at [https://basdevaan.nl/playground/fluidui](https://basdevaan.nl/playground/fluidui). Technically, you can even read this blog inside the playground 😃.
 
 ![Untitled](assets/assets/blogpost/fluid-ui-in-practice/example.png)
 

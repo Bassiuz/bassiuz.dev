@@ -19,7 +19,7 @@ Whenever we ran FVM in our CI, it weirdly kept prompting us with a problem:
 
 But I was actually pretty sure we ran the FVM function in a folder with a pubspec.yaml file! After triple checking this on our build machine and trying some manual FVM usages, I started researching this issue and found a open ticket on the FVM Github page: 
 
-[https://github.com/leoafarias/fvm/issues/638](https://github.com/leoafarias/fvm/issues/638)
+[https://github.com/btwld/fvm/issues/638](https://github.com/btwld/fvm/issues/638)
 
 The problem's description was somewhat unclear, but it seemed to match the issue I was experiencing. At the time of researching it was an open issue, so I added to the issue that I also encountered this problem and was able to help reproducing it if possible. But at that moment the yearly goal of Dutch Coding Company struck to my head; open source contributions! This was my moment to shine and help out figuring out what was happening.
 
