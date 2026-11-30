@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06031a">
 <title>Artificial Intelligence in my software, Bas de Vaan</title>
 <meta name="description" content="How Bas de Vaan uses AI when building software.">
 <link rel="canonical" href="https://basdevaan.nl/new5/ai/en/">
@@ -14,28 +15,30 @@
 <meta name="twitter:card" content="summary">
 
 <link rel="icon" type="image/png" href="/favicon.png">
-<link rel="preload" href="/new5/fonts/epilogue-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/new5/site.css">
+<link rel="preload" href="/new5/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/new5/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/new5/site.css?v=a4f19571">
 <script>document.documentElement.classList.add('js')</script>
-<script src="/new5/site.js" defer></script>
+<script src="/new5/site.js?v=15795f8e" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true" data-progress></div>
+<div class="glow" aria-hidden="true" data-glow></div>
 <header class="bar" data-bar>
-  <a class="wordmark" href="/new5/">B@sdevaan.nl</a>
+  <a class="wordmark" href="/new5/" data-mail-trigger>B@sdevaan.nl</a>
   <nav aria-label="Main">
     <a href="/new5/blog/">Blog</a>
-    <a href="/new5/ai/en/" aria-current="page">AI<span class="long"> manifest</span></a>
+    <a href="/new5/ai/en/" aria-current="page">AI</a>
     <a href="/playground/fluidui">Playground</a>
   </nav>
-  <a class="button" href="mailto:b@sdevaan.nl?subject=Hi%20Bas">Email me</a>
 </header>
 <main id="main">
-<article class="manifest" data-chapter="light">
-  <figure class="manifest-photo"><img src="/assets/assets/blogpost/ai/bas-mobile.jpg" width="1066" height="1600" alt="Bas de Vaan holding his phone"></figure>
+<article class="manifest">
+  <figure class="manifest-photo frame clip"><img src="/assets/assets/blogpost/ai/bas-mobile.jpg" width="1066" height="1600" alt="Bas de Vaan holding his phone"></figure>
   <div class="manifest-text">
-    <h1 class="reveal">Artificial Intelligence in my software</h1>
     <p class="lang-switch reveal"><a href="/new5/ai/en/" aria-current="page">English</a><a href="/new5/ai/nl/" hreflang="nl" lang="nl">Nederlands</a></p>
+    <h1 class="reveal">Artificial Intelligence in my software</h1>
     <div class="prose reveal"><p>I use Artificial Intelligence while developing my software. This piece of technology brings a huge acceleration and is a good tool to broaden my knowledge. AI will never be a replacement for creativity, is no reason to not be critical on software security and usability and never has the upper hand in making technical choices. This manifest describes the choices I make every time I decide to use AI in what I develop.</p>
 <p>With the growing use of AI in the world in making basically everything there is an understandable resistance, something I feel myself too. I can&#39;t go outside without seeing the same tasteless AI posters in the street. The same text styles, whiskers around titles and obvious fake people or products on it. AI slop is everywhere around us and it&#39;s a very natural reaction to reject everything regarding AI. Also in the field of Software Development is a boom in AI slop. On every field, every hobby, every game there are new tools that swarm the field. Everybody can now write a piece of software, put it somewhere for people to use and then just see what happens. Security in software is a real concern, and for a user it&#39;s an investment to start using a new software tool. If they find out later that it&#39;s not built well, or is quickly discontinued, it is a big disappointment.</p>
 <p>I have more than a decade of experience in writing software within multiple disciplines, and would be capable of building a nice product without the use of AI. However I think that this all or nothing approach is a real waste. There are things that AI is really good at and it&#39;s a missed opportunity to not use this as an extent of your own skills. But it&#39;s also not more than that, it should be used as an extent of one&#39;s skills. In all those years I&#39;ve been doing software development, I think I got a good grip on what disciplines still need human input.</p>
@@ -59,17 +62,11 @@
   </div>
 </article>
 </main>
-<footer class="footer" data-chapter="dark">
-  <div class="footer-cols">
-    <div><p>Pages</p><ul>
-      <li><a href="/new5/">Home</a></li><li><a href="/new5/blog/">Blog</a></li>
-      <li><a href="/new5/ai/en/">AI manifest</a></li><li><a href="/playground/fluidui">Fluid UI playground</a></li></ul></div>
-    <div><p>Elsewhere</p><ul><li><a href="https://github.com/bassiuz" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/bas-de-vaan-31609046/" rel="noopener">LinkedIn</a></li></ul></div>
-    <div><p>Write to me</p><ul><li><a href="mailto:b@sdevaan.nl?subject=Hi%20Bas">b@sdevaan.nl</a></li><li>Replies within a few days</li></ul></div>
-    <div><p>Latest post</p><ul><li><a href="/new5/b/mtga-set-swapper/">From RCQ Prep to Open Source: The Story of the MTG Arena Set Swapper</a></li><li>8 October 2025</li></ul></div>
-  </div>
-  <p class="footer-mark" aria-hidden="true">B@sdevaan.nl</p>
-  <p class="footer-legal">Thank you for getting all the way to the bottom of the page. &copy; 2026 Bas de Vaan</p>
+<footer class="footer">
+  <img class="footer-bg" src="/assets/assets/images/nature-min-min.jpg" width="1365" height="937" alt="" loading="lazy">
+  <p class="footer-thanks reveal">Thank you for getting all the way to the bottom of the page</p>
+  <ul class="footer-socials reveal"><li><a href="https://github.com/bassiuz" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/bas-de-vaan-31609046/" rel="noopener">LinkedIn</a></li></ul>
+  <p class="footer-mark" aria-hidden="true" data-rise><span>b@sdevaan.nl</span></p>
 </footer>
 </body>
 </html>
