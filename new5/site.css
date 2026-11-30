@@ -322,5 +322,5 @@ main, .footer { position: relative; z-index: 2; }
 /* Very narrow phones: the full menu still fits next to the wordmark. */
 @media (max-width: 380px) {
   .bar { gap: 10px; }
-  .bar nav { gap: 10px; letter-spacing: .02em; font-size: .68rem; }
+  .bar nav { gap: 10px; letter-spacing: 0; font-size: 11px; }
 }
