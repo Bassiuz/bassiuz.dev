@@ -316,3 +316,11 @@ main, .footer { position: relative; z-index: 2; }
 .social-tiles { grid-template-columns: repeat(2, 1fr); max-width: 720px; margin-inline: auto; }
 .skill-grid > li { min-width: 0; }
 .skill h3 { overflow-wrap: anywhere; }
+
+/* Long bare URLs in posts wrap instead of widening the page on phones. */
+.prose { overflow-wrap: anywhere; }
+/* Very narrow phones: the full menu still fits next to the wordmark. */
+@media (max-width: 380px) {
+  .bar { gap: 10px; }
+  .bar nav { gap: 10px; letter-spacing: .02em; font-size: .68rem; }
+}
