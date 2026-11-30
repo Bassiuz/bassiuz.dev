@@ -1,99 +1,127 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/">
-
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="Bas de Vaan, Flutter developer from the Netherlands. Blog, projects and talks.">
-
-  <!-- iOS meta tags & icons -->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="bassiuz_dev">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>Bas de Vaan - Software Developer</title>
-  <link rel="manifest" href="manifest.json">
-
-  <style>
-    html, body { margin: 0; height: 100%; background: #fff; }
-    #splash { position: fixed; inset: 0; display: grid; place-items: center;
-      color: #111; font: 600 20px/1.2 system-ui, sans-serif; transition: opacity .3s; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06031a">
+<title>Bas de Vaan, Flutter developer</title>
+<meta name="description" content="I am Bas de Vaan, a Flutter developer from the Netherlands who builds apps, tools and side projects to find out what works, and I write about what I learn.">
+<link rel="canonical" href="https://basdevaan.nl/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Bas de Vaan, Flutter developer">
+<meta property="og:description" content="I am Bas de Vaan, a Flutter developer from the Netherlands who builds apps, tools and side projects to find out what works, and I write about what I learn.">
+<meta property="og:url" content="https://basdevaan.nl/">
+<meta property="og:image" content="https://basdevaan.nl/assets/assets/images/bassie-min-min.jpg">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Bas de Vaan","url":"https://basdevaan.nl/","image":"https://basdevaan.nl/assets/assets/images/bassie-min-min.jpg","jobTitle":"Flutter developer","worksFor":{"@type":"Organization","name":"MedApp"},"knowsAbout":["Flutter","Dart","Mobile development","Open source","TypeScript","Python"],"sameAs":["https://github.com/bassiuz","https://www.linkedin.com/in/bas-de-vaan-31609046/"]}</script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=a4f19571">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/site.js?v=15795f8e" defer></script>
 </head>
 <body>
-  <div id="splash">B@sdevaan.nl</div>
-  <script>
-    // Old hash links (/#/blogs) keep working after the switch to path URLs.
-    if (location.hash.startsWith('#/')) history.replaceState(null, '', location.hash.slice(1));
-  </script>
-  <script>
-    (()=>{var C={blink:!0,gecko:!1,webkit:!1,unknown:!1},A=()=>navigator.vendor==="Google Inc."||navigator.userAgent.includes("Edg/")?"blink":navigator.vendor==="Apple Computer, Inc."?"webkit":navigator.vendor===""&&navigator.userAgent.includes("Firefox")?"gecko":"unknown",T=A(),x=()=>typeof ImageDecoder>"u"?!1:T==="blink",R=()=>typeof Intl.v8BreakIterator<"u"&&typeof Intl.Segmenter<"u",j=()=>typeof window.TextCluster<"u",B=()=>{let n=[0,97,115,109,1,0,0,0,1,5,1,95,1,120,0];return WebAssembly.validate(new Uint8Array(n))},K=()=>{let n=document.createElement("canvas");return n.width=1,n.height=1,n.getContext("webgl2")!=null?2:n.getContext("webgl")!=null?1:-1},$=()=>window.chrome&&chrome.runtime&&chrome.runtime.id,f={browserEngine:T,hasImageCodecs:x(),hasChromiumBreakIterators:R(),hasTextCluster:j(),supportsWasmGC:B(),crossOriginIsolated:window.crossOriginIsolated,webGLVersion:K(),isChromeExtension:$()};function m(...n){return new URL(W(...n),document.baseURI).toString()}function W(...n){return n.filter(e=>!!e).map((e,s)=>s===0?L(e):F(L(e))).filter(e=>e.length).join("/")}function F(n){let e=0;for(;e<n.length&&n.charAt(e)==="/";)e++;return n.substring(e)}function L(n){let e=n.length;for(;e>0&&n.charAt(e-1)==="/";)e--;return n.substring(0,e)}function _(n,e){return n.canvasKitBaseUrl?n.canvasKitBaseUrl:e.engineRevision&&!e.useLocalCanvasKit?W("https://www.gstatic.com/flutter-canvaskit",e.engineRevision):"canvaskit"}var g=class{constructor(){this._scriptLoaded=!1}setTrustedTypesPolicy(e){this._ttPolicy=e}async loadEntrypoint(e){let{entrypointUrl:s=m("main.dart.js"),onEntrypointLoaded:t,nonce:r}=e||{};return this._loadJSEntrypoint(s,t,r)}async load(e,s,t,r,i){i??=a=>{a.initializeEngine(t).then(l=>l.runApp())};let{entrypointBaseUrl:o}=t,{entryPointBaseUrl:c}=t;if(!o&&c&&(console.warn("[deprecated] `entryPointBaseUrl` is deprecated and will be removed in a future release. Use `entrypointBaseUrl` instead."),o=c),e.compileTarget==="dart2wasm")return this._loadWasmEntrypoint(e,s,o,i);{let a=e.mainJsPath??"main.dart.js",l=m(o,a);return this._loadJSEntrypoint(l,i,r)}}didCreateEngineInitializer(e){typeof this._didCreateEngineInitializerResolve=="function"&&(this._didCreateEngineInitializerResolve(e),this._didCreateEngineInitializerResolve=null,delete _flutter.loader.didCreateEngineInitializer),typeof this._onEntrypointLoaded=="function"&&this._onEntrypointLoaded(e)}_loadJSEntrypoint(e,s,t){let r=typeof s=="function";if(!this._scriptLoaded){this._scriptLoaded=!0;let i=this._createScriptTag(e,t);if(r)console.debug("Injecting <script> tag. Using callback."),this._onEntrypointLoaded=s,document.head.append(i);else return new Promise((o,c)=>{console.debug("Injecting <script> tag. Using Promises. Use the callback approach instead!"),this._didCreateEngineInitializerResolve=o,i.addEventListener("error",c),document.head.append(i)})}}async _loadWasmEntrypoint(e,s,t,r){if(!this._scriptLoaded){this._scriptLoaded=!0,this._onEntrypointLoaded=r;let{mainWasmPath:i,jsSupportRuntimePath:o}=e,c=m(t,i),a=m(t,o);this._ttPolicy!=null&&(a=this._ttPolicy.createScriptURL(a));let p=(await import(a)).compileStreaming(fetch(c)),d;e.renderer==="skwasm"?d=(async()=>{let u=await s.skwasm;return window._flutter_skwasmInstance=u,{skwasm:u.wasmExports,skwasmWrapper:u,ffi:{memory:u.wasmMemory}}})():d=Promise.resolve({}),await(await(await p).instantiate(await d)).invokeMain()}}_createScriptTag(e,s){let t=document.createElement("script");t.type="application/javascript",s&&(t.nonce=s);let r=e;return this._ttPolicy!=null&&(r=this._ttPolicy.createScriptURL(e)),t.src=r,t}};async function E(n,e,s){if(e<0)return n;let t,r=new Promise((i,o)=>{t=setTimeout(()=>{o(new Error(`${s} took more than ${e}ms to resolve. Moving on.`,{cause:E}))},e)});return Promise.race([n,r]).finally(()=>{clearTimeout(t)})}var v=class{setTrustedTypesPolicy(e){this._ttPolicy=e}loadServiceWorker(e){if(!e||!("serviceWorker"in navigator))return Promise.resolve();let s=()=>{console.warn(`Loading the service worker using Flutter bootstrap is deprecated and will stop working in a future release.
-For more details, see: https://github.com/flutter/flutter/issues/156910`)},t=()=>{let{serviceWorkerVersion:r,serviceWorkerUrl:i=m(`flutter_service_worker.js?v=${r}`),timeoutMillis:o=4e3}=e,c=i;this._ttPolicy!=null&&(c=this._ttPolicy.createScriptURL(c));let a=navigator.serviceWorker.register(c).then(l=>this._getNewServiceWorker(l,r)).then(this._waitForServiceWorkerActivation);return E(a,o,"prepareServiceWorker")};return e.serviceWorkerUrl!=null?(s(),t()):navigator.serviceWorker.getRegistration().then(r=>r?t():Promise.resolve())}async _getNewServiceWorker(e,s){if(!e.active&&(e.installing||e.waiting))return console.debug("Installing/Activating first service worker."),e.installing||e.waiting;if(e.active.scriptURL.endsWith(s))return console.debug("Loading from existing service worker."),e.active;{let t=await e.update();return console.debug("Updating service worker."),t.installing||t.waiting||t.active}}async _waitForServiceWorkerActivation(e){if(!e||e.state==="activated")if(e){console.debug("Service worker already active.");return}else throw new Error("Cannot activate a null service worker!");return new Promise((s,t)=>{e.addEventListener("statechange",()=>{e.state==="activated"&&(console.debug("Activated new service worker."),s())})})}};var y=class{constructor(e,s="flutter-js"){let t=e||[/\.js$/,/\.mjs$/];window.trustedTypes&&(this.policy=trustedTypes.createPolicy(s,{createScriptURL:function(r){if(r.startsWith("blob:"))return r;let i=new URL(r,window.location),o=i.pathname.split("/").pop();if(t.some(a=>a.test(o)))return i.toString();console.error("URL rejected by TrustedTypes policy",s,":",r,"(download prevented)")}}))}};var b=(n,e)=>{let s=window._flutter?.buildConfig?.wasmHashes,t=s?.[e];if(!t&&e.includes("/")){let a=e.split("/").pop();t=s?.[a]}let r="crossOriginStorage"in navigator&&"requestFileHandles"in navigator.crossOriginStorage;r&&console.log("Cross-Origin Storage is supported. See https://wicg.github.io/cross-origin-storage/ for more details.");let i=async a=>{let l={algorithm:"SHA-256",value:a};try{let[p]=await navigator.crossOriginStorage.requestFileHandles([l]),d=await p.getFile();return new Response(d,{headers:{"Content-Type":"application/wasm"}})}catch(p){p.name==="NotAllowedError"?console.warn(`Not allowed to retrieve ${e} (hash: ${a}).`):p.name!=="NotFoundError"&&console.warn(`Unexpected error during retrieval of ${e} (hash: ${a}).`,p)}},o=async()=>{if(r&&t){let l=await i(t);if(l)return l}let a=await fetch(n);if(r&&t&&a.ok){let l={algorithm:"SHA-256",value:t},p=a.clone();(async()=>{try{let d=await p.blob(),[h]=await navigator.crossOriginStorage.requestFileHandles([l],{create:!0}),w=await h.createWritable();await w.write(d),await w.close()}catch(d){console.warn(`Error storing ${e} (hash: ${t}):`,d)}})()}return a},c=WebAssembly.compileStreaming(o());return(a,l)=>((async()=>{let p=await c,d=await WebAssembly.instantiate(p,a);l(d,p)})(),{})};var I=(n,e,s,t)=>(window.flutterCanvasKitLoaded=(async()=>{if(window.flutterCanvasKit)return window.flutterCanvasKit;let r=s.hasChromiumBreakIterators&&s.hasImageCodecs;if(!r&&e.canvasKitVariant=="chromium")throw"Chromium CanvasKit variant specifically requested, but unsupported in this browser";let i=r&&e.canvasKitVariant!=="full",o=i&&e.preferWebParagraph&&s.hasTextCluster,c=t;o?c=m(c,"webparagraph"):i&&(c=m(c,"chromium"));let a=m(c,"canvaskit.js");n.flutterTT.policy&&(a=n.flutterTT.policy.createScriptURL(a));let l="canvaskit.wasm";o?l="webparagraph/canvaskit.wasm":i&&(l="chromium/canvaskit.wasm");let p=b(m(c,"canvaskit.wasm"),l),d=await import(a);return window.flutterCanvasKit=await d.default({instantiateWasm:p}),window.flutterCanvasKit})(),window.flutterCanvasKitLoaded);var U=async(n,e,s,t)=>{let i=!s.hasImageCodecs||!s.hasChromiumBreakIterators?"skwasm_heavy":e.enableWimp?"wimp":"skwasm",o=m(t,`${i}.js`),c=o;n.flutterTT.policy&&(c=n.flutterTT.policy.createScriptURL(c));let a=b(m(t,`${i}.wasm`),`${i}.wasm`),l=await import(c);return!s.crossOriginIsolated&&!e.forceSingleThreadedSkwasm&&!e.suppressMultithreadingWarning&&console.warn(`Flutter Web: Skwasm uses multi-threading and web workers for better performance, but your page needs to be cross-origin isolated to support multi-threading. Skwasm will run in single-threaded mode.
-To enable multithreading, serve your app with these HTTP response headers:
-  Cross-Origin-Opener-Policy: same-origin
-  Cross-Origin-Embedder-Policy: require-corp
-See https://web.dev/articles/coop-coep for guidance.
-To silence this warning, set \`suppressMultithreadingWarning: true\` in your Flutter configuration.`),await l.default({skwasmSingleThreaded:e.enableWimp||!s.crossOriginIsolated||s.isChromeExtension||e.forceSingleThreadedSkwasm,instantiateWasm:a,locateFile:(p,d)=>p.endsWith(".ww.js")?URL.createObjectURL(new Blob([`
-"use strict";
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true" data-progress></div>
+<div class="glow" aria-hidden="true" data-glow></div>
+<header class="bar" data-bar>
+  <a class="wordmark" href="/" data-mail-trigger>B@sdevaan.nl</a>
+  <nav aria-label="Main">
+    <a href="/blog/">Blog</a>
+    <a href="/ai/en/">AI</a>
+    <a href="/playground/fluidui">Playground</a>
+  </nav>
+</header>
+<main id="main">
 
-let eventListener;
-eventListener = (message) => {
-    const pendingMessages = [];
-    const data = message.data;
-    data["instantiateWasm"] = (info,receiveInstance) => {
-        const instance = new WebAssembly.Instance(data["wasm"], info);
-        return receiveInstance(instance, data["wasm"])
-    };
-    import(data.js).then(async (skwasm) => {
-        await skwasm.default(data);
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-bg" data-parallax="0.12"><img src="/assets/assets/images/background_bassie-min-min.jpg" width="1512" height="1006" alt=""></div>
+  <div class="hero-gridwrap" aria-hidden="true"><div class="hero-grid" data-grid></div></div>
+  <div class="hero-in">
+  <h1 id="hero-title" class="hero-title" aria-label="Bas de Vaan"><span class="name" aria-hidden="true" data-name data-mail-trigger><span class="ch swap" style="--d:0ms"><span class="a">B</span><span class="b">b</span></span><span class="ch swap" style="--d:93ms"><span class="a">a</span><span class="b">@</span></span><span class="ch" style="--d:178ms">s</span><span class="sp"> </span><span class="ch it" style="--d:253ms">d</span><span class="ch it" style="--d:318ms">e</span><span class="sp"> </span><span class="ch swap" style="--d:373ms"><span class="a">V</span><span class="b">v</span></span><span class="ch" style="--d:416ms">a</span><span class="ch" style="--d:447ms">a</span><span class="ch" style="--d:460ms">n</span><span class="tld"><span>.nl</span></span></span></h1>
+  <p class="hero-role"><span data-type='[&quot;Software Developer&quot;,&quot;Internet Nerd&quot;,&quot;Internet Browser&quot;,&quot;Cheese- &amp; Hagelslaglover&quot;,&quot;Cheesy joketeller&quot;,&quot;Flutter Developer&quot;,&quot;Flutter Enthusiast&quot;,&quot;Mobile Connaiseur&quot;,&quot;Mobile Developer&quot;,&quot;Magic the Gathering player&quot;]'>Software Developer</span><span class="cursor" aria-hidden="true">_</span></p>
+  </div>
+  <span class="hero-plumb" aria-hidden="true"></span>
+</section>
 
-        removeEventListener("message", eventListener);
-        for (const message of pendingMessages) {
-            dispatchEvent(message);
-        }
-    });
-    removeEventListener("message", eventListener);
-    eventListener = (message) => {
+<section class="intro" aria-labelledby="intro-title">
+  <figure class="frame clip"><img src="/assets/assets/images/bassie-min.jpeg" width="1600" height="1600" alt="Bas de Vaan, smiling, in a flowered shirt" loading="lazy"></figure>
+  <div class="intro-text">
+    <h2 id="intro-title" class="reveal"><span class="intro-im">I'm</span> Bas de Vaan</h2>
+    <p class="intro-role reveal" data-copy="tagline">I love to build things that I actually test and use, and share that with the rest of the world!</p>
+    <p class="reveal" data-copy="intro.0">I've been making apps for more than a decade and I'm still not bored of it. By day I build Flutter apps at MedApp. The rest goes to side projects: tools for professional card gamers, sweet apps for Padel players and support for my fellow developers around the world.</p>
+    <p class="reveal" data-copy="intro.1">Whenever I have an idea, I quickly build the first version and test it out. I keep what works, cut what doesn't. This clear approach based on usability and usefulness helps me build things that actually help people.</p>
+    <p class="reveal" data-copy="intro.2">I care about open source and fix the tools I use when they break. I like sharing what I learned on a stage, and I go to meetups to hear what everyone else is building.</p>
+  </div>
+</section>
 
-        pendingMessages.push(message);
-    };
+<section class="skills" aria-labelledby="now-title">
+  <h2 id="now-title" data-copy="nowTitle" data-decode aria-label="Now"><span aria-hidden="true">Now</span></h2>
+  
+  <ul class="skill-grid">
+    <li class="reveal"><div class="skill tilt"><svg class="skill-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><h3 data-copy="now.0.title" data-decode aria-label="Transforming padel with Pamigo"><span aria-hidden="true">Transforming padel with Pamigo</span></h3><p data-copy="now.0.text">I am building an app that takes a different approach on playing Padel with people. Making sure there is something to play for but stay encouraging for new players to join.</p></div></li>
+    <li class="reveal"><div class="skill tilt"><svg class="skill-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><h3 data-copy="now.1.title" data-decode aria-label="Building decks.pro"><span aria-hidden="true">Building decks.pro</span></h3><p data-copy="now.1.text">Small, free tools for competitive card players. Each one solves one problem or serves one use case. No big app that solves everything, but a bundle of small tools that solve issues all players might encounter.</p><p><a class="tile-link" href="https://decks.pro" rel="noopener"><span data-copy="now.1.link">decks.pro</span> &rarr;</a></p></div></li>
+    <li class="reveal"><div class="skill tilt"><svg class="skill-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4.5L16.5 4a2.1 2.1 0 0 1 3 3L8 18.5 4 20ZM14.5 6l3 3"/></svg><h3 data-copy="now.2.title" data-decode aria-label="Building software with AI"><span aria-hidden="true">Building software with AI</span></h3><p data-copy="now.2.text">I stay sharp on how I work with AI. Artificial Intelligence is a nice tool that works for a lot of stuff, but is also bad in a lot of other things. I have a clear split in what I do and don't do with AI.</p><p><a class="tile-link" href="/ai/en/"><span data-copy="now.2.link">How I use AI</span> &rarr;</a></p></div></li>
+  </ul>
+</section>
 
-    addEventListener("message", eventListener);
-};
-addEventListener("message", eventListener);
-`],{type:"application/javascript"})):m(t,p),mainScriptUrlOrBlob:o})};var P=f.supportsWasmGC,k=class{async loadEntrypoint(e){let{serviceWorker:s,...t}=e||{},r=new y,i=new v;i.setTrustedTypesPolicy(r.policy),await i.loadServiceWorker(s).catch(c=>{console.warn("Exception while loading service worker:",c)});let o=new g;return o.setTrustedTypesPolicy(r.policy),this.didCreateEngineInitializer=o.didCreateEngineInitializer.bind(o),o.loadEntrypoint(t)}async load({serviceWorkerSettings:e,onEntrypointLoaded:s,nonce:t,config:r}={}){r??={};let i=_flutter.buildConfig;if(!i)throw"FlutterLoader.load requires _flutter.buildConfig to be set";let o=r.wasmAllowList?.[f.browserEngine]??C[f.browserEngine],c=u=>{switch(u){case"skwasm":return P?f.webGLVersion>0?o?null:`Skwasm is disabled by your wasmAllowList configuration for browser engine "${f.browserEngine}".`:"Skwasm requires WebGL support; this browser does not provide it.":"Skwasm requires WasmGC support; this browser does not implement it yet.";default:return null}},a=u=>u.compileTarget==="dart2wasm"&&!P?"dart2wasm requires WasmGC support; this browser does not implement it yet.":r.renderer&&r.renderer!=u.renderer?`The application is configured to use the "${r.renderer}" renderer; this build targets "${u.renderer}".`:c(u.renderer),l,p=[];for(let u of i.builds){let S=a(u);if(S===null){l=u;break}p.push({candidate:u,reason:S})}if(r.verboseBuildSelection)for(let u of p)console.warn(`Flutter Web: build ${u.candidate.compileTarget}/${u.candidate.renderer} was skipped: ${u.reason}`);if(!l)throw console.warn("Flutter Web: no compatible build found for this browser."+(r.verboseBuildSelection?"":" Set `verboseBuildSelection: true` in your Flutter configuration to see why each candidate was rejected.")),new Error("FlutterLoader could not find a build compatible with configuration and environment.");let d={};d.flutterTT=new y,e&&(d.serviceWorkerLoader=new v,d.serviceWorkerLoader.setTrustedTypesPolicy(d.flutterTT.policy),await d.serviceWorkerLoader.loadServiceWorker(e).catch(u=>{console.warn("Exception while loading service worker:",u)}));let h=_(r,i);l.renderer==="canvaskit"?d.canvasKit=I(d,r,f,h):l.renderer==="skwasm"&&(d.skwasm=U(d,r,f,h));let w=new g;return w.setTrustedTypesPolicy(d.flutterTT.policy),this.didCreateEngineInitializer=w.didCreateEngineInitializer.bind(w),w.load(l,d,r,t,s)}};window._flutter||(window._flutter={});window._flutter.loader||(window._flutter.loader=new k);})();
-//# sourceMappingURL=flutter.js.map
+<section class="skills" aria-labelledby="built-title">
+  <h2 id="built-title" data-copy="projectsTitle" data-decode aria-label="Things I built"><span aria-hidden="true">Things I built</span></h2>
+  <ul class="skill-grid">
+    <li class="reveal"><div class="skill tilt"><svg class="skill-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><h3 data-copy="projects.0.title" data-decode aria-label="Moxify"><span aria-hidden="true">Moxify</span></h3><p data-copy="projects.0.text">Scan your Magic: the Gathering cards with your phone camera. On iOS and Android.</p><p><a class="tile-link" href="https://moxifymtg.com" rel="noopener"><span data-copy="projects.0.link">moxifymtg.com</span> &rarr;</a></p></div></li>
+    <li class="reveal"><div class="skill tilt"><svg class="skill-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><h3 data-copy="projects.1.title" data-decode aria-label="decks.pro"><span aria-hidden="true">decks.pro</span></h3><p data-copy="projects.1.text">A shelf of small web tools for tournament players: sideboarding, sealed, draw odds and more.</p><p><a class="tile-link" href="https://decks.pro" rel="noopener"><span data-copy="projects.1.link">decks.pro</span> &rarr;</a></p></div></li>
+    <li class="reveal"><div class="skill tilt"><svg class="skill-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><h3 data-copy="projects.2.title" data-decode aria-label="MTG Arena Set Swapper"><span aria-hidden="true">MTG Arena Set Swapper</span></h3><p data-copy="projects.2.text">Swaps MTG Arena card art for the paper versions, so practising online looks like the cards at the tournament. Started as RCQ prep, ended up open source.</p><p><a class="tile-link" href="/b/mtga-set-swapper/"><span data-copy="projects.2.link">Read the story</span> &rarr;</a></p></div></li>
+    <li class="reveal"><div class="skill tilt"><svg class="skill-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 13l9 5 9-5"/></svg><h3 data-copy="projects.3.title" data-decode aria-label="neo_fade_ui"><span aria-hidden="true">neo_fade_ui</span></h3><p data-copy="projects.3.text">A Flutter component library with glass morphism and gradient effects.</p><p><a class="tile-link" href="https://pub.dev/packages/neo_fade_ui" rel="noopener"><span data-copy="projects.3.link">pub.dev</span> &rarr;</a></p></div></li>
+    <li class="reveal"><div class="skill tilt"><svg class="skill-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5v14M16 5v14M3 9.5h5M3 14.5h5M16 9.5h5M16 14.5h5"/></svg><h3 data-copy="projects.4.title" data-decode aria-label="flutter_golden_animation"><span aria-hidden="true">flutter_golden_animation</span></h3><p data-copy="projects.4.text">Golden tests for animations: capture the frames of a widget animation and test them like screenshots.</p><p><a class="tile-link" href="https://pub.dev/packages/flutter_golden_animation" rel="noopener"><span data-copy="projects.4.link">pub.dev</span> &rarr;</a></p></div></li>
+    <li class="reveal"><div class="skill tilt"><svg class="skill-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M3 12l4-4M3 12l4 4M21 12l-4-4M21 12l-4 4"/></svg><h3 data-copy="projects.5.title" data-decode aria-label="Fluid UI"><span aria-hidden="true">Fluid UI</span></h3><p data-copy="projects.5.text">Sizes that scale smoothly between phone and desktop instead of jumping at breakpoints.</p><p><a class="tile-link" href="/playground/fluidui"><span data-copy="projects.5.link">Try the playground</span> &rarr;</a></p></div></li>
+  </ul>
+</section>
 
-    if (!window._flutter) {
-  window._flutter = {};
-}
-_flutter.buildConfig = {"engineRevision":"89c39edfdfae2949f6806e4a315c0c08522238b7","wasmHashes":{"wimp.wasm":"e924eaafd801d41e017d178f3fd5cf8a417f641fe35c9ed34a4e1d7582283e0c","webparagraph/canvaskit.wasm":"0ce1b05082efdc8529550e8a01f6ff0593972d55525035010e26f5600aa9f254","skwasm.wasm":"e540fd5e8303b7b68ec2718cb49e9c421f8ade3075b15e02a7059a62654df9a1","chromium/canvaskit.wasm":"ae8ff1d858140f7b1300ced3fa89fb8c9dce0a400a0f4f1e11f6dcfb3315fdcf","canvaskit.wasm":"fbed517a43e82452404446683f00f2e876d835aed84410695759e67b6bb01cd3","skwasm_heavy.wasm":"565f5cc1cca6ab120f11934b105f01fec4b58b480c82e0889dca93af8e6f8635","main.dart.wasm":"80eaf43ce66c746d5dd4477c9d6ee222ce3b970cd7e722491c6778d95e27b0d8"},"builds":[{"compileTarget":"dart2wasm","renderer":"skwasm","mainWasmPath":"main.dart.wasm","jsSupportRuntimePath":"main.dart.mjs"},{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"}]};
+<section class="articles" aria-labelledby="articles-title">
+  <h2 id="articles-title" data-decode aria-label="Recent Articles"><span aria-hidden="true">Recent Articles</span></h2>
+  <ul class="post-cards">
+    <li class="reveal"><a class="post-card tilt" href="/b/mtga-set-swapper/">
+      <span class="post-card-img"><img src="/assets/assets/blogpost/mtga-set-swapper/banner.png" alt="" loading="lazy" width="800" height="450"></span>
+      <span class="post-card-title">From RCQ Prep to Open Source: The Story of the MTG Arena Set Swapper</span>
+      <time class="label" datetime="2025-10-08">8 October 2025</time></a></li>
+    <li class="reveal"><a class="post-card tilt" href="/b/rick-rrrr/">
+      <span class="post-card-img"><img src="/assets/assets/blogpost/rick-rrrr/rick.png" alt="" loading="lazy" width="800" height="450"></span>
+      <span class="post-card-title">Rick RRRR - Rick Rolling your app users in a vibrating new dimension!</span>
+      <time class="label" datetime="2024-04-01">1 April 2024</time></a></li>
+    <li class="reveal"><a class="post-card tilt" href="/b/fixing-fvm/">
+      <span class="post-card-img"><img src="/assets/assets/blogpost/fixing-fvm/tweet.png" alt="" loading="lazy" width="800" height="450"></span>
+      <span class="post-card-title">Fixing FVM With an open source mindset!</span>
+      <time class="label" datetime="2024-02-29">29 February 2024</time></a></li>
+  </ul>
+  <p class="more reveal"><a class="pill" href="/blog/"><span>Read More ...</span><svg class="arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10" stroke="currentColor" stroke-width="1.5"/></svg></a></p>
+</section>
 
-    _flutter.loader.load({
-      onEntrypointLoaded: async function (engineInitializer) {
-        const appRunner = await engineInitializer.initializeEngine();
-        await appRunner.runApp();
-        document.getElementById('splash')?.remove();
-      }
-    });
-  </script>
+<section class="socials" aria-labelledby="socials-title">
+  <div class="socials-bg" data-parallax="0.15"><img src="/assets/assets/images/fietsen-min-min.jpg" width="1750" height="1167" alt="" loading="lazy"></div>
+  <h2 id="socials-title" data-decode aria-label="Find me on"><span aria-hidden="true">Find me on</span></h2>
+  <ul class="social-tiles reveal"><li><a class="social-tile" href="https://github.com/bassiuz" rel="noopener"><span>GitHub</span><small>github.com/bassiuz</small><svg class="arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10" stroke="currentColor" stroke-width="1.5"/></svg></a></li><li><a class="social-tile" href="https://www.linkedin.com/in/bas-de-vaan-31609046/" rel="noopener"><span>LinkedIn</span><small>linkedin.com/in/bas-de-vaan</small><svg class="arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10" stroke="currentColor" stroke-width="1.5"/></svg></a></li></ul>
+</section>
+
+<section class="quote" aria-label="Mobile">
+  <div class="shots" aria-hidden="true"><div class="shots-track" style="--loop:216s"><img src="/shots/01-moxify.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/02-cargo-beast.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/03-fantasy-draft.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_1-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/04-game-collection.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/05-moxify.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/06-pamigo.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_2-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/07-sideboard.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/08-fantasy-draft.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/09-cargo-beast.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_3-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/10-moxify.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/11-vinted-hunter.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/12-game-collection.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_4-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/13-can-i-draw.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/14-mtgo-trader.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/15-pamigo.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_5-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/16-sealed.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/17-moxify.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/18-fantasy-draft.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_6-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/19-fantasy-draft.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_7-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_8-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/01-moxify.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/02-cargo-beast.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/03-fantasy-draft.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_1-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/04-game-collection.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/05-moxify.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/06-pamigo.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_2-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/07-sideboard.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/08-fantasy-draft.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/09-cargo-beast.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_3-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/10-moxify.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/11-vinted-hunter.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/12-game-collection.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_4-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/13-can-i-draw.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/14-mtgo-trader.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/15-pamigo.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_5-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/16-sealed.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/17-moxify.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/18-fantasy-draft.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_6-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/shots/19-fantasy-draft.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_7-min-min.jpg" width="293" height="633" alt="" loading="lazy"><img src="/assets/assets/images/screenshot_8-min-min.jpg" width="293" height="633" alt="" loading="lazy"></div></div>
+  <blockquote class="reveal"><p>I've developed my first mobile app over 10 years ago, and never lost the love for mobile since!</p></blockquote>
+</section>
+
+<section class="collab" aria-labelledby="collab-title">
+  <div class="collab-text">
+    <h2 id="collab-title" data-copy="collabTitle" data-decode aria-label="Let's build something"><span aria-hidden="true">Let's build something</span></h2>
+    <p class="reveal" data-copy="collab.0">I'm always looking for new exciting stuff, and love to give a talk on your meetup or convention. I love to talk all things development, and am an expert on Mobile Development, Flutter and have a warm heart for Open Source. I can also give a positive but critical thought on working with Artificial Intelligence.</p>
+    <p class="reveal" data-copy="collab.1">Building something in Flutter or around Magic: the Gathering? Get in touch! My email is <a href="mailto:b@sdevaan.nl?subject=Hi%20Bas">b@sdevaan.nl</a> and I reply within a few days.</p>
+  </div>
+  <figure class="frame clip"><img src="/assets/assets/images/bassie2-min-min.jpg" width="800" height="800" alt="Bas de Vaan" loading="lazy"></figure>
+</section>
+</main>
+<footer class="footer">
+  <img class="footer-bg" src="/assets/assets/images/nature-min-min.jpg" width="1365" height="937" alt="" loading="lazy">
+  <p class="footer-thanks reveal">Thank you for getting all the way to the bottom of the page</p>
+  <ul class="footer-socials reveal"><li><a href="https://github.com/bassiuz" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/bas-de-vaan-31609046/" rel="noopener">LinkedIn</a></li></ul>
+  <p class="footer-mark" aria-hidden="true" data-rise><span>b@sdevaan.nl</span></p>
+</footer>
 </body>
 </html>
