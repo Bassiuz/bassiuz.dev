@@ -15,6 +15,10 @@
     the `--base-href` argument provided to `flutter build`.
   -->
   <base href="/">
+  <!-- This page doubles as 404.html. The playground is the only route the static site leaves to Flutter; any other unknown path goes home instead of a blank screen. -->
+  <script>
+    if (location.pathname !== '/' && !location.pathname.startsWith('/playground/')) location.replace('/');
+  </script>
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
