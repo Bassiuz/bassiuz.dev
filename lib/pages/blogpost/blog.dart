@@ -4,12 +4,22 @@ import 'data/fixing_fvm.dart';
 import 'data/fluid_ui_in_practice.dart';
 import 'data/flutter_recap_2023.dart';
 import 'data/fluttercon_2023.dart';
+import 'data/jewelry.dart';
 import 'data/mtga_set_swapper.dart';
 import 'data/responsive_design_fluid_ui.dart';
 import 'data/rick_rrrr.dart';
 import 'data/widgetbook_testing.dart';
 
 enum Blog {
+  jewelry(
+      markdownContent: jewelryContent,
+      title: 'Jewelry - Golden Integration Tests 💎',
+      slug: 'jewelry',
+      bannerLocation: AssetGenImage('assets/blogpost/jewelry/banner.png'),
+      publicationDate: '01 / 12 / 2026',
+      summary:
+          'Jewelry records every frame of a Flutter integration test and compares the whole flow against golden frames. Why I built it and how it works.'),
+
   mtgaSetSwapper(
       markdownContent: mtgaSetSwapperContent,
       title: 'From RCQ Prep to Open Source: The Story of the MTG Arena Set Swapper 🕷️',
